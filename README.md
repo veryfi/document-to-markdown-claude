@@ -26,13 +26,9 @@ Claude chooses the right way to send the document, converts it, and either shows
 
 ## Gemini CLI
 
-This repository is also a Gemini CLI extension.
+This repository is also a Gemini CLI extension. Install it from the Gemini CLI extension gallery, or follow the Gemini CLI documentation for installing an extension from a GitHub repository.
 
-```bash
-gemini extensions install https://github.com/veryfi/document-to-markdown-claude
-```
-
-Start Gemini CLI and run `/mcp auth veryfi` to sign in with your Veryfi account in the browser. Then ask Gemini to convert a document, for example "convert ./invoice.pdf to markdown".
+After installing, start Gemini CLI and run `/mcp auth veryfi` to sign in with your Veryfi account in the browser. Then ask Gemini to convert a document, for example "convert ./invoice.pdf to markdown".
 
 ## Supported documents and limits
 
