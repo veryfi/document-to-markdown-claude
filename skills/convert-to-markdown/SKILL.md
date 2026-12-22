@@ -18,7 +18,7 @@ Pass **exactly one** source to `convert_document`. Pick the first that applies:
 1. **File attached to the chat, and the host can pass attachments** → pass it as `file` (the host fills `download_url` and `file_id`; never copy bytes).
 2. **Public https link** → `file_url`. For several links that form one document, `file_urls`.
 3. **File attached but cannot be passed as `file`, or a file on the user's computer / in the workspace** → call `request_upload` with the `file_name`. Then either:
-   - if the file is in a shell-accessible sandbox, try once to upload it as a multipart form field named `file`: `curl -sS -F "file=@<path>" <upload_url>`, or
+   - if the file is in a shell-accessible sandbox, try once to send it to the returned `upload_url` yourself as a multipart form POST with the file in a field named `file`, or
    - if there is no shell, or the upload is refused (network blocked, 403, proxy error), give the user the upload link right away, note it expires in one hour, and ask them to reply once the file is uploaded. Do not try other workarounds.
    Once uploaded, call `convert_document` with the `upload_id`. Do not call `convert_document` until the upload is confirmed.
 4. **Very small file only (a few KB)** → `file_data` as base64 plus `file_name` with its extension.
