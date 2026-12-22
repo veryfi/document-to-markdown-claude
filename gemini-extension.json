@@ -1,6 +1,6 @@
 {
   "name": "veryfi-document-to-markdown",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Convert PDFs, images, and Office documents into clean Markdown with Veryfi's document parsing API.",
   "mcpServers": {
     "veryfi": {
